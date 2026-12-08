@@ -26,7 +26,7 @@
     "engines": {
         "node": ">=22"
     },
-    "packageManager": "pnpm@10.30.3",
+    "packageManager": "pnpm@12.14.0",
     "homepage": "https://github.com/Darco2903/typed-emitter#readme",
     "bugs": {
         "url": "https://github.com/Darco2903/typed-emitter/issues"
@@ -55,6 +55,6 @@
         "@types/node": "^25.3.5",
         "rimraf": "^6.1.3",
         "typescript": "^5.9.3",
-        "vitest": "^4.0.18"
+        "vitest": "^5.0.5"
     }
 }
