@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { TypedEmitterProtected } from "../../src";
+import { TypedEmitterProtected } from "../../src/index.js";
 
 //////////////////////////
 // create TypedEmitterProtected tests

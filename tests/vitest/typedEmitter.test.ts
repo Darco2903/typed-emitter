@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { TypedEmitter } from "../../src";
+import { TypedEmitter } from "../../src/index.js";
 import { Second } from "@darco2903/secondthought";
 
 //////////////////////////
